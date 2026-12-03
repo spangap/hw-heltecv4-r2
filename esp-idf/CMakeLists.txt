@@ -11,7 +11,7 @@ idf_component_register(
     SRCS
         "src/heltecv4r2.cpp"
         # This board's one self-assertion (detect_hw), called by
-        # spangapInit() before any bus is claimed.
+        # spangapConfirmBoard() from serviceRunStart(), before the first onStart().
         "src/detect.cpp"
         ${SPANGAP_CONDITIONAL_SRCS}
     INCLUDE_DIRS "include" ${SPANGAP_CONDITIONAL_INCLUDE_DIRS}
